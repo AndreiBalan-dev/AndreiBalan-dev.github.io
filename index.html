@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andrei Balan</title>
+<meta name="description" content="Full-stack engineer and founder in Bucharest. Projects and awards: There Is No Website, Algebo.ai, Bresla and Bannerlord mods.">
+<meta property="og:title" content="Andrei Balan">
+<meta property="og:description" content="Full-stack engineer and founder in Bucharest. Hackathon winner, founder of Algebo.ai and Bresla.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://andreibalan-dev.github.io/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='8' width='30' height='16' rx='3' fill='%23ffe44f'/%3E%3Ctext x='16' y='21' font-family='Arial,sans-serif' font-weight='700' font-size='12' text-anchor='middle'%3EAB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --paper: #ffffff;
+    --ink: #000000;
+    --muted: #595959;
+    --marker: #ffe44f;
+    --marker-soft: #fff4ad;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Schibsted Grotesk", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+  }
+  main { max-width: 44rem; margin: 0 auto; padding: 3.5rem 1.25rem 3rem; }
+  header h1 {
+    font-size: clamp(2.75rem, 12vw, 5.25rem);
+    line-height: .95;
+    letter-spacing: -0.04em;
+    font-weight: 800;
+    margin: 0 0 1rem;
+  }
+  .lede { font-size: 1.25rem; line-height: 1.45; margin: 0 0 1.1rem; max-width: 32rem; }
+  .contact, .links { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin: 0; padding: 0; list-style: none; font-weight: 500; }
+  a { color: inherit; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: .2em; }
+  a:hover { background: var(--marker-soft); }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 2px; }
+  section { margin-top: 3.75rem; }
+  h2 { font-size: 1.6rem; line-height: 1.2; letter-spacing: -0.02em; font-weight: 800; margin: 0 0 1.1rem; }
+  h3 { font-size: 1.35rem; line-height: 1.25; letter-spacing: -0.015em; font-weight: 800; margin: 0; }
+
+  mark {
+    color: inherit;
+    background-color: transparent;
+    background-image: linear-gradient(100deg, rgba(255,228,79,0) 0, var(--marker) .35em, var(--marker) calc(100% - .35em), rgba(255,228,79,0) 100%);
+    background-repeat: no-repeat;
+    background-size: 100% .95em;
+    background-position: 0 78%;
+    padding: 0 .14em;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+  .highlights { list-style: none; margin: 0; padding: 0; }
+  .highlights li { font-size: 1.2rem; line-height: 1.5; margin: 0 0 1.1rem; max-width: 40rem; }
+  @media (prefers-reduced-motion: no-preference) {
+    .highlights mark { animation: swipe .55s cubic-bezier(.3,.7,.35,1) both; }
+    .highlights li:nth-child(1) mark { animation-delay: .2s; }
+    .highlights li:nth-child(1) mark + mark { animation-delay: .5s; }
+    .highlights li:nth-child(2) mark { animation-delay: .8s; }
+    .highlights li:nth-child(2) mark + mark { animation-delay: 1.05s; }
+    .highlights li:nth-child(3) mark { animation-delay: 1.3s; }
+    .highlights li:nth-child(4) mark { animation-delay: 1.55s; }
+    .highlights li:nth-child(4) mark + mark { animation-delay: 1.75s; }
+  }
+  @keyframes swipe { from { background-size: 0 .95em; } to { background-size: 100% .95em; } }
+
+  .project { margin: 0 0 2.6rem; }
+  .when { color: var(--muted); margin: .15rem 0 .7rem; font-size: .98rem; }
+  .project p { margin: 0 0 .7rem; max-width: 40rem; }
+  .facts { margin: 0 0 .9rem; padding-left: 1.15rem; max-width: 40rem; }
+  .facts li { margin: .3rem 0; }
+
+  .plain { list-style: none; margin: 0; padding: 0; }
+  .plain li { margin: 0 0 1.05rem; max-width: 40rem; }
+  .plain strong { font-weight: 800; }
+
+  footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem 3rem; color: var(--muted); font-size: .95rem; }
+
+  @media (min-width: 48rem) {
+    main { padding-top: 5.5rem; }
+    body { font-size: 1.1rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Andrei Balan</h1>
+    <p class="lede">Full-stack engineer and founder in Bucharest, now doing an MSc in data science and AI.</p>
+    <ul class="contact">
+      <li><a href="https://www.linkedin.com/in/andrei-balan-dev/">LinkedIn</a></li>
+      <li><a href="https://github.com/AndreiBalan-dev">GitHub</a></li>
+    </ul>
+  </header>
+
+  <section aria-labelledby="highlights">
+    <h2 id="highlights">Highlights</h2>
+    <ul class="highlights">
+      <li><mark>Best Overall, 1st of 500+ projects</mark> at Hackathon with Lewis 2024. The site reached <mark>#3 on Hacker News</mark>.</li>
+      <li>Founded Algebo.ai, an AI math tutor that won the <mark>EUROPEN Market Expansion Award</mark> and the <mark>Public Choice Award</mark> at Gen-E 2026. Romania had never won either category before.</li>
+      <li>Wrote Bannerlord mods with <mark>345,000+ downloads</mark> on Nexus Mods.</li>
+      <li>The first and only student to receive the <mark>Dean's Trophy</mark> and the <mark>University Anniversary Medal</mark> at Titu Maiorescu University.</li>
+      <li>Now building Bresla, a panel of animators, VFX artists and editors who will judge AI video for the labs that make it.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="projects">
+    <h2 id="projects">Projects</h2>
+
+    <article class="project">
+      <h3>There Is No Website</h3>
+      <p class="when">August 2024, Hackathon with Lewis</p>
+      <p>A physics playground built with React and Matter.js for the theme “Functionally Dysfunctional”. Almost all of it was built in the last 24 hours of the hackathon week, with Rudransh Joshi helping on the minigames and story.</p>
+      <ul class="facts">
+        <li>Best Overall, 1st of 500+ submissions</li>
+        <li>#3 on Hacker News and #1 on r/InternetIsBeautiful</li>
+        <li>Up to 20,000 visitors a day and 12 million file requests. While it was trending I cut its data use 10x and its load time 6x.</li>
+      </ul>
+      <ul class="links">
+        <li><a href="https://www.thereisnoweb.site/">Live site</a></li>
+        <li><a href="https://github.com/AndreiBalan-dev/there-is-no-website">Code on GitHub</a></li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <h3>Algebo.ai</h3>
+      <p class="when">December 2025 to August 2026, founder and CEO</p>
+      <p>An AI math tutor for the Romanian Bacalaureat. It turns exam prep into short, personalised practice with game mechanics. I led a team of more than ten people and did most of the product, engineering, financial plan and pitching myself.</p>
+      <ul class="facts">
+        <li>EUROPEN Market Expansion Award from JA Europe at Gen-E 2026, presented at the EUROPEN gala in Brussels with a €1,000 prize and a trip to Slush 2026 in Helsinki</li>
+        <li>Public Choice Award at the Gen-E 2026 finals in Riga, with more than 1,200 votes from across Europe</li>
+        <li>Won the JA Romania national final, plus the Best Financial Plan Award from KPMG Romania</li>
+      </ul>
+      <ul class="links">
+        <li><a href="https://algebo.ai/">algebo.ai</a></li>
+        <li><a href="https://jaeurope.org/gen_e-2026-online-awards-winners/">JA Europe award announcement</a></li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <h3>Bresla</h3>
+      <p class="when">October 2026 to now, founder</p>
+      <p>Labs that train video models need people who can tell when motion looks wrong. Bresla is putting together a paid panel of working animators, VFX artists and editors to judge AI video. Labs will get the results as scores, preference data and training tasks.</p>
+      <ul class="facts">
+        <li>Designed Bresla Motion v1, a benchmark of 7 video models from 7 labs across 8 motion categories and 12 failure tags. It runs once the pre-seed round closes.</li>
+        <li>Building the judging tools myself: Gravity Fit, Contact Lock, Motion-Only Lens, Arc Tracer and Pop Strip</li>
+      </ul>
+      <ul class="links">
+        <li><a href="https://bresla.ai/">bresla.ai</a></li>
+        <li><a href="https://bresla.ai/demo">Try a judging task</a></li>
+      </ul>
+    </article>
+
+    <article class="project">
+      <h3>Mount &amp; Blade II: Bannerlord mods</h3>
+      <p class="when">2021 to now</p>
+      <p>Eleven gameplay mods for Bannerlord, written in C# with Harmony. I've kept them working through the game's updates and answered players' bug reports for five years.</p>
+      <ul class="facts">
+        <li>345,000+ downloads on Nexus Mods, plus more on Steam Workshop</li>
+        <li>The most popular one, UnlimitedCAP, has 298,000 downloads and 4,000 endorsements</li>
+      </ul>
+      <ul class="links">
+        <li><a href="https://www.nexusmods.com/profile/ing322/mods">Nexus Mods page</a></li>
+      </ul>
+    </article>
+  </section>
+
+  <section aria-labelledby="more">
+    <h2 id="more">More projects</h2>
+    <ul class="plain">
+      <li><strong>iBudget</strong>, July 2024. A budget app built in 36 hours at Headstarter's first hackathon. In its first 8 hours, 350+ people signed up and it had 3,000+ views. <a href="https://www.ibudget.app">Live site</a>, <a href="https://github.com/AndreiBalan-dev/iBudgets">code</a></li>
+      <li><strong>RetroRings</strong>, July 2024. Built in 24 hours with Tejas and Rudransh for a Codedex hackathon. It predicts the Paris 2024 Olympics from Tokyo 2021 results, using a PyTorch model and a FastAPI back end. <a href="https://try-catch-us.vercel.app/">Live site</a>, <a href="https://github.com/AndreiBalan-dev/tryCatchUs">code</a></li>
+      <li><strong>Next.js</strong>, 2026. Traced a production bundling bug in Next.js 16 and opened a fix upstream. <a href="https://github.com/vercel/next.js/pull/89244">Pull request #89244</a></li>
+      <li><strong>Oritsu.fun</strong>, 2020. A Discord bot for moderation and music that I built and ran on my own. It reached 400 servers and 35,000 users.</li>
+      <li><strong>PasswordHelper</strong>, 2022. A site that teaches what makes a password strong. First place at the municipal stage of Romania's National Innovation and Creativity Olympiad. <a href="https://github.com/AndreiBalan-dev/PasswordHelper">Code</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="work">
+    <h2 id="work">Work</h2>
+    <ul class="plain">
+      <li><strong>AfterQuery Experts</strong>, frontier software engineer for AI model training, contract, since October 2026</li>
+      <li><strong>DataAnnotation</strong>, software engineer for AI model training, contract, since September 2026</li>
+      <li><strong>Green Tree Marketing</strong>, full-stack developer since January 2026, front-end developer from February 2025. I moved 7+ older products, some of them 10 years old, to React, and was picked as the first engineer to lead the company's AI and automation work. The SASS build tool I wrote was in every company project within my first month.</li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="education">
+    <h2 id="education">Education</h2>
+    <ul class="plain">
+      <li><strong>MSc in Data Science and Artificial Intelligence</strong>, Titu Maiorescu University, 2026 to 2028</li>
+      <li><strong>BSc in Computer Science</strong>, Titu Maiorescu University, 2023 to 2026. 10 out of 10 on all three parts of the final exam. Dean's Trophy and University Anniversary Medal, each given to a student for the first time. Member of the University Senate.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <p>Updated December 2026.</p>
+</footer>
+</body>
+</html>
